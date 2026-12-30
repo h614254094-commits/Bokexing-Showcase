@@ -1,0 +1,13 @@
+# 本仓库只放作品集文档和脱敏截图；避免以后误传生产配置。
+node_modules/
+.env
+.env.*
+secrets*.json
+*.local.json
+cloudbaserc.local.json
+sync-token.txt
+temp/
+temp_material/
+*.pem
+*.p12
+*.key
